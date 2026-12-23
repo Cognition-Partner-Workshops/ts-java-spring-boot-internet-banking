@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21.0.2_13-jre-alpine
+FROM eclipse-temurin:21.0.13.1_2-jre-alpine
 LABEL maintainer="chinthaka@javatodev.com"
 VOLUME /main-app
 ADD build/libs/internet-banking-config-server-0.0.1-SNAPSHOT.jar app.jar
